@@ -117,6 +117,11 @@ nav button:disabled{opacity:.4;cursor:not-allowed}
 .photo .hs rect.zone{stroke:rgba(240,125,0,.55)}.photo .hs.on rect.zone{stroke:var(--o);stroke-width:7}.photo .hs circle+text{fill:#1b1b1b}.photo .hs.seen circle+text{fill:#fff}
 .chip.vu strong::after,#modes button.vu::after{content:" ✓";color:var(--ok)}
 .chip.vu strong::after{font-size:16px}
+.avous #modes button:not(.vu),.avous .chip:not(.vu),.avous .hs:not(.seen) circle{animation:avous 1s ease-in-out infinite}
+@keyframes avous{50%{box-shadow:0 0 0 6px rgba(240,125,0,.55);border-color:var(--o);opacity:.65}}
+.mv{transition:transform 1s,d 1s,opacity .5s}#knob{transform-origin:132px 200px}
+.mstep{align-items:flex-start;padding:8px 12px;font-size:14px}.mstep:disabled{opacity:.5}.mstep.good:disabled{opacity:1}.mstep.cur{border-color:var(--o);box-shadow:0 0 0 3px var(--ol)}
+.avous .mstep.next{animation:avous 1s ease-in-out infinite}
 </style>
 </head>
 <body>
@@ -140,12 +145,12 @@ nav button:disabled{opacity:.4;cursor:not-allowed}
   <button id="key" tabindex="-1" aria-hidden="true"></button>
 </div>
 
-<script type="application/json" id="data">{"s01": {"t": ["Bienvenue dans ce module sur les condensateurs moteurs.", "Vous allez apprendre à les reconnaître, à lire leurs marquages, à les contrôler en sécurité et à les remplacer.", "Ce module ne remplace ni votre habilitation électrique (NF C 18-510), ni les procédures de votre entreprise, ni la notice constructeur."], "at": [0.0, 3.45, 9.86], "d": 19.2}, "s02": {"t": ["En monophasé, un moteur a du mal à démarrer seul.", "Le condensateur décale le courant de l'enroulement auxiliaire et crée un champ tournant.", "Le condensateur permanent reste en circuit pendant toute la marche.", "Le condensateur de démarrage n'agit que quelques instants, puis un contact le déconnecte.", "S'il est défaillant, le moteur peut bourdonner sans démarrer."], "at": [0.0, 3.55, 8.61, 12.39, 17.71], "d": 21.3}, "s03": {"t": ["Le condensateur permanent travaille en continu. Il relève de la norme EN 60252-1.", "Le condensateur de démarrage travaille brièvement. Il relève de la norme EN 60252-2.", "La capacité s'exprime en microfarads. Déplacez le curseur pour voir l'effet d'une mauvaise valeur.", "À retenir : la bonne capacité est celle prévue par le constructeur.", "« Plus de µF » ne veut pas dire « mieux »."], "at": [0.0, 7.49, 14.39, 20.7, 25.12], "d": 27.5}, "s04": {"t": ["Voici l'étiquette d'un vrai condensateur.", "Cliquez sur les 8 marquages pour découvrir leur signification.", "Avant de débrancher, photographiez toujours l'étiquette et le câblage."], "at": [0.0, 2.66, 6.6], "d": 10.2}, "s05": {"t": ["La classe de sécurité décrit le comportement du condensateur en cas de défaillance.", "La norme actuelle utilise S0 à S3. P0, P1 et P2 sont les anciennes appellations de S0, S1 et S2.", "Cliquez sur chaque classe.", "Sans raccourci trompeur : une classe de sécurité n'indique ni la qualité ni la durée de vie.", "Elle ne rend pas le condensateur « incassable » ni sans danger à manipuler.", "Au remplacement : respectez la classe exigée par le constructeur.", "Jamais de classe inférieure « pour dépanner »."], "at": [0.0, 4.63, 12.67, 14.61, 20.36, 24.72, 29.01], "d": 31.3}, "s06": {"t": ["Les classes A à D indiquent la durée de vie probable, dans les conditions prévues.", "De 30 000 heures pour la classe A à 1 000 heures pour la classe D. Ce n'est pas une garantie.", "La norme EN 60252-2 concerne les condensateurs de démarrage, électrolytiques ou à film métallisé.", "Ne laissez jamais en service permanent un condensateur prévu uniquement pour le démarrage : échauffement et destruction possibles."], "at": [0.0, 4.58, 9.89, 18.29], "d": 25.8}, "s07": {"t": ["Un moteur qui bourdonne, démarre mal, un condensateur gonflé ou une capacité hors tolérance sont des indices.", "Cliquez sur chacun, puis traitez la situation du sèche-linge à pompe à chaleur.", "Attention : un symptôme n'est pas un diagnostic."], "at": [0.0, 7.27, 11.66], "d": 14.7}, "s08": {"t": ["Avant tout contrôle, remettez les 4 actions dans le bon ordre.", "Ne déchargez jamais un condensateur en court-circuitant ses bornes avec un tournevis.", "Un multimètre n'est pas un vérificateur d'absence de tension."], "at": [0.0, 3.69, 7.98], "d": 11.6}, "s09": {"t": ["À vous de jouer.", "Le condensateur est marqué 12 µF ± 5 %. Vous mesurez 9,8 µF.", "Cette valeur respecte-t-elle la tolérance ?"], "at": [0.0, 1.39, 8.62], "d": 10.8}, "s10": {"t": ["Pour remplacer un condensateur, comparez les 7 critères.", "Choisissez maintenant le bon remplaçant.", "Deux condensateurs de même capacité ne sont pas forcément interchangeables."], "at": [0.0, 3.89, 6.19], "d": 10.4}, "q1": {"t": ["Quel est le rôle du condensateur dans un moteur monophasé ?"], "at": [0.0], "d": 2.8}, "q2": {"t": ["Que signifie 12 µF ± 5 % ?"], "at": [0.0], "d": 3.4}, "q3": {"t": ["Que signifie le marquage P2 ?"], "at": [0.0], "d": 1.8}, "q4": {"t": ["Quelle précaution prendre avant de mesurer un condensateur ?"], "at": [0.0], "d": 2.8}, "q5": {"t": ["Quels critères vérifier avant son remplacement ?"], "at": [0.0], "d": 2.3}, "c1": {"t": ["La bonne réponse est la B.", "Le condensateur crée un déphasage dans l'enroulement auxiliaire."], "at": [0.0, 2.29], "d": 6.1}, "c2": {"t": ["La bonne réponse est la C.", "Pour 12 µF à 5 %, la capacité doit être comprise entre 11,4 et 12,6 µF."], "at": [0.0, 2.32], "d": 9.7}, "c3": {"t": ["La bonne réponse est la A.", "P2 est l'ancienne appellation de S2 : défaillance en circuit ouvert uniquement, avec protection."], "at": [0.0, 2.3], "d": 8.4}, "c4": {"t": ["La bonne réponse est la D.", "Hors tension, vérification d'absence de tension, puis décharge par une méthode validée."], "at": [0.0, 2.2], "d": 7.9}, "c5": {"t": ["La bonne réponse est la B.", "Tous les critères comptent, pas seulement la capacité."], "at": [0.0, 2.25], "d": 5.2}, "rok": {"t": ["Bravo, le module est validé.", "Gardez en tête le mémo terrain."], "at": [0.0, 2.25], "d": 4.1}, "rko": {"t": ["Le score de 80 % n'est pas atteint.", "Relisez les explications, puis recommencez le quiz."], "at": [0.0, 2.56], "d": 5.9}, "m3": {"t": ["Un condensateur moteur peut porter l'indication 450 volts alternatifs, alors que le moteur fonctionne sur un réseau de 230 volts.", "Pourquoi cette différence ?", "Parce que la tension aux bornes du condensateur peut être supérieure à celle de l'alimentation, en raison du déphasage électrique créé par les enroulements du moteur et le condensateur.", "C'est pourquoi il ne faut jamais choisir un condensateur uniquement en fonction de la tension du réseau.", "Lors d'un remplacement, il est essentiel de respecter la tension nominale indiquée sur le condensateur d'origine."], "at": [0.0, 8.42, 10.18, 20.4, 26.01], "d": 32.2}, "m8": {"t": ["Les condensateurs de démarrage relèvent de l'EN 60252-2.", "Les condensateurs permanents relèvent de l'EN 60252-1."], "at": [0.0, 5.19], "d": 10.1}}</script>
+<script type="application/json" id="data">{"s01": {"t": ["Bienvenue dans ce module sur les condensateurs moteurs.", "Vous allez apprendre à les reconnaître, à lire leurs marquages, à les contrôler en sécurité et à les remplacer.", "Ce module ne remplace ni votre habilitation électrique (NF C 18-510), ni les procédures de votre entreprise, ni la notice constructeur."], "at": [0.0, 3.14, 9.38], "d": 18.4}, "s02": {"t": ["En monophasé, un moteur a du mal à démarrer seul.", "Le condensateur décale le courant de l'enroulement auxiliaire et crée un champ tournant.", "Le condensateur permanent reste en circuit pendant toute la marche.", "Le condensateur de démarrage n'agit que quelques instants, puis un contact le déconnecte.", "S'il est défaillant, le moteur peut bourdonner sans démarrer.", "À vous : cliquez sur les trois boutons au-dessus du schéma."], "at": [0.0, 3.47, 8.58, 12.24, 17.42, 20.8], "d": 24.1}, "s03": {"t": ["Le condensateur permanent travaille en continu. Il relève de la norme EN 60252-1.", "Le condensateur de démarrage travaille brièvement. Il relève de la norme EN 60252-2.", "La capacité s'exprime en microfarads. Déplacez le curseur pour voir l'effet d'une mauvaise valeur.", "À retenir : la bonne capacité est celle prévue par le constructeur.", "« Plus de µF » ne veut pas dire « mieux »."], "at": [0.0, 6.55, 13.34, 19.8, 24.21], "d": 26.8}, "s04": {"t": ["Voici l'étiquette d'un vrai condensateur.", "Cliquez sur les 8 marquages pour découvrir leur signification.", "Avant de débrancher, photographiez toujours l'étiquette et le câblage."], "at": [0.0, 2.66, 6.6], "d": 10.2}, "s05": {"t": ["La classe de sécurité décrit le comportement du condensateur en cas de défaillance.", "La norme actuelle utilise S0 à S3. P0, P1 et P2 sont les anciennes appellations de S0, S1 et S2.", "Cliquez sur chaque classe.", "Sans raccourci trompeur : une classe de sécurité n'indique ni la qualité ni la durée de vie.", "Elle ne rend pas le condensateur « incassable » ni sans danger à manipuler.", "Au remplacement : respectez la classe exigée par le constructeur.", "Jamais de classe inférieure « pour dépanner »."], "at": [0.0, 4.63, 12.67, 14.61, 20.36, 24.72, 29.01], "d": 31.3}, "s06": {"t": ["Les classes A à D indiquent la durée de vie probable, dans les conditions prévues.", "De 30 000 heures pour la classe A à 1 000 heures pour la classe D. Ce n'est pas une garantie.", "La norme EN 60252-2 concerne les condensateurs de démarrage, électrolytiques ou à film métallisé.", "Ne laissez jamais en service permanent un condensateur prévu uniquement pour le démarrage : échauffement et destruction possibles."], "at": [0.0, 4.99, 10.44, 18.51], "d": 26.1}, "s07": {"t": ["Un moteur qui bourdonne, démarre mal, un condensateur gonflé ou une capacité hors tolérance sont des indices.", "Cliquez sur chacun, puis traitez la situation du sèche-linge à pompe à chaleur.", "Attention : un symptôme n'est pas un diagnostic."], "at": [0.0, 7.27, 11.66], "d": 14.7}, "s08": {"t": ["Avant tout contrôle, remettez les 4 actions dans le bon ordre.", "Ne déchargez jamais un condensateur en court-circuitant ses bornes avec un tournevis.", "Un multimètre n'est pas un vérificateur d'absence de tension."], "at": [0.0, 3.69, 7.98], "d": 11.6}, "s09": {"t": ["À vous de jouer.", "Le condensateur est marqué 12 µF ± 5 %. Vous mesurez 9,8 µF.", "Cette valeur respecte-t-elle la tolérance ?"], "at": [0.0, 1.35, 8.69], "d": 10.8}, "s10": {"t": ["Pour remplacer un condensateur, comparez les 7 critères.", "Choisissez maintenant le bon remplaçant.", "Deux condensateurs de même capacité ne sont pas forcément interchangeables."], "at": [0.0, 3.89, 6.19], "d": 10.4}, "q1": {"t": ["Quel est le rôle du condensateur dans un moteur monophasé ?"], "at": [0.0], "d": 2.8}, "q2": {"t": ["Que signifie 12 µF ± 5 % ?"], "at": [0.0], "d": 3.3}, "q3": {"t": ["Que signifie le marquage P2 ?"], "at": [0.0], "d": 1.8}, "q4": {"t": ["Quelle précaution prendre avant de mesurer un condensateur ?"], "at": [0.0], "d": 2.8}, "q5": {"t": ["Quels critères vérifier avant son remplacement ?"], "at": [0.0], "d": 2.3}, "c1": {"t": ["La bonne réponse est la B.", "Le condensateur crée un déphasage dans l'enroulement auxiliaire."], "at": [0.0, 2.29], "d": 6.1}, "c2": {"t": ["La bonne réponse est la C.", "Pour 12 µF à 5 %, la capacité doit être comprise entre 11,4 et 12,6 µF."], "at": [0.0, 2.08], "d": 9.1}, "c3": {"t": ["La bonne réponse est la A.", "P2 est l'ancienne appellation de S2 : défaillance en circuit ouvert uniquement, avec protection."], "at": [0.0, 2.3], "d": 8.4}, "c4": {"t": ["La bonne réponse est la D.", "Hors tension, vérification d'absence de tension, puis décharge par une méthode validée."], "at": [0.0, 2.2], "d": 7.9}, "c5": {"t": ["La bonne réponse est la B.", "Tous les critères comptent, pas seulement la capacité."], "at": [0.0, 2.25], "d": 5.2}, "rok": {"t": ["Bravo, le module est validé.", "Gardez en tête le mémo terrain."], "at": [0.0, 2.25], "d": 4.1}, "rko": {"t": ["Pour valider le module, il faut 100 % de bonnes réponses.", "Relisez les explications, puis recommencez le quiz."], "at": [0.0, 3.95], "d": 7.3}, "m3": {"t": ["Un condensateur moteur peut porter l'indication 450 volts alternatifs, alors que le moteur fonctionne sur un réseau de 230 volts.", "Pourquoi cette différence ?", "Parce que la tension aux bornes du condensateur peut être supérieure à celle de l'alimentation, en raison du déphasage électrique créé par les enroulements du moteur et le condensateur.", "C'est pourquoi il ne faut jamais choisir un condensateur uniquement en fonction de la tension du réseau.", "Lors d'un remplacement, il est essentiel de respecter la tension nominale indiquée sur le condensateur d'origine."], "at": [0.0, 8.42, 10.18, 20.4, 26.01], "d": 32.2}, "m8": {"t": ["Les condensateurs de démarrage relèvent de l'EN 60252-2.", "Les condensateurs permanents relèvent de l'EN 60252-1."], "at": [0.0, 5.37], "d": 10.3}, "mm": {"t": ["Avant de toucher un condensateur, vérifiez s'il est encore chargé.", "L'appareil est hors tension, et l'absence de tension a été vérifiée au VAT.", "Branchez le cordon noir sur COM, et le cordon rouge sur V.", "Réglez le multimètre sur volts continu, calibre 1000 volts, puis testez-le sur une source connue.", "Posez les pointes sur les deux bornes, sans toucher les parties métalliques.", "Une valeur différente de zéro signifie qu'il est chargé. Déchargez-le avec le dispositif prévu, puis mesurez à nouveau.", "À vous : cliquez sur les cinq étapes."], "at": [0.0, 4.15, 8.84, 12.93, 18.74, 22.74, 29.69], "d": 32.3}}</script>
 <script>
 "use strict";
 const D=JSON.parse(document.getElementById("data").textContent);
-const KEY="afd_condensateurs_v2";
-const fresh=()=>({v:2,ok:{},heard:{},vm:[],power:0,slid:0,cls:[],help:0,screen:0,seen:{},marks:[],symp:[],step:0,scen:null,exo:null,repl:null,quiz:{i:0,answers:[]},best:null});
+const KEY="afd_condensateurs_v3";
+const fresh=()=>({v:3,mm:0,ok:{},heard:{},vm:[],power:0,slid:0,cls:[],help:0,screen:0,seen:{},marks:[],symp:[],step:0,scen:null,exo:null,repl:null,quiz:{i:0,answers:[]},best:null});
 let S=fresh();
 function findAPI(w){try{for(let n=0;w&&n<10;n++){if(w.API)return w.API;if(w===w.parent)break;w=w.parent}}catch(e){}return null}
 const API=findAPI(window)||(window.opener?findAPI(window.opener):null);
@@ -157,18 +162,18 @@ const lms={on:false,t0:Date.now(),
   this.set("cmi.core.session_time",p(Math.floor(s/3600))+":"+p(Math.floor(s/60)%60)+":"+p(s%60));this.set("cmi.core.exit","suspend");this.commit();API.LMSFinish("");this.on=false}};
 if(API){const x=String(API.LMSInitialize(""));lms.on=x==="true"||!!API.LMSGetValue("cmi.core.lesson_status")}
 /* dans un LMS : état lu dans le LMS uniquement (poste partagé) */
-try{const raw=lms.on?lms.get("cmi.suspend_data"):localStorage.getItem(KEY);const s=JSON.parse(raw);if(s&&s.quiz){if(s.v===2)S=Object.assign(fresh(),s);else S.best=s.best}}catch(e){}
+try{const raw=lms.on?lms.get("cmi.suspend_data"):localStorage.getItem(KEY);const s=JSON.parse(raw);if(s&&s.quiz){if(s.v===3)S=Object.assign(fresh(),s);else S.best=s.best}}catch(e){}
 if(lms.on){const st=lms.get("cmi.core.lesson_status");if(st===""||st==="not attempted")lms.set("cmi.core.lesson_status","incomplete")}
 function save(){const j=JSON.stringify(S);
  if(lms.on){lms.set("cmi.suspend_data",j);lms.set("cmi.core.lesson_location",S.screen);lms.commit()}
  else{try{localStorage.setItem(KEY,j)}catch(e){}}}
 function report(){if(!lms.on||S.best===null)return;
  lms.set("cmi.core.score.min",0);lms.set("cmi.core.score.max",100);lms.set("cmi.core.score.raw",S.best);
- lms.set("cmi.core.lesson_status",S.best>=80?"passed":"failed");lms.commit()}
+ lms.set("cmi.core.lesson_status",S.best>=100?"passed":"failed");lms.commit()}
 addEventListener("pagehide",()=>lms.end());addEventListener("beforeunload",()=>lms.end());
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const L="ABCD";
-const CH=["Accueil","1 · Comprendre","2 · Marquages","3 · Diagnostic","4 · Remplacer","5 · Quiz"];
+const CH=["Accueil","1 · Comprendre","2 · Marquages","3 · Diagnostic","4 · Charge","5 · Remplacer","6 · Quiz"];
 
 /* ---------- dessins ---------- */
 function capSVG(x,y,bulged){
@@ -212,7 +217,7 @@ const SCREENS=[
    <text x="659" y="186" font-size="12">Enroulement</text><text x="659" y="202" font-size="12">principal</text>
    <!-- auxiliaire -->
    <path class="wire" d="M220 52V92M220 150V168M220 192V240M220 252V282H280M400 282H450V332"/>
-   <g id="sw"><circle cx="220" cy="92" r="5"/><circle cx="220" cy="150" r="5"/><path id="blade" class="wire" d="M220 150L220 92"/><text x="172" y="126" font-size="13" text-anchor="end" id="swt"></text></g>
+   <path class="wire" id="link" d="M220 92V150" style="display:none"/><g id="sw"><circle cx="220" cy="92" r="5"/><circle cx="220" cy="150" r="5"/><path id="blade" class="wire" d="M220 150L220 92"/><text x="172" y="126" font-size="13" text-anchor="end" id="swt"></text></g>
    <path class="wire" id="plates" d="M194 168H246M194 192H246"/>
    <text x="182" y="186" font-size="15" font-weight="700" text-anchor="end" id="ct">Condensateur</text>
    <path class="wire" d="M220 192V252"/>
@@ -245,7 +250,7 @@ const SCREENS=[
    $("#expl").innerHTML=txt[mode];
    const r=$("#rotor"),f1=$("#f1"),f2=$("#f2"),st=$("#status"),bl=$("#blade");
    r.classList.remove("spin","hum");f1.classList.toggle("on",on);f2.classList.toggle("on",on&&mode!="hs");
-   $("#sw").style.display=mode=="start"?"":"none";
+   $("#sw").style.display=mode=="start"?"":"none";$("#link").style.display=mode=="start"?"none":"";
    if(mode!="start")bl.setAttribute("d","M220 150L220 92");
    else{bl.setAttribute("d","M220 150L220 92");$("#swt").textContent="Contact fermé"}
    $("#ct").textContent=mode=="hs"?"✖ Défaillant":"Condensateur";
@@ -258,7 +263,7 @@ const SCREENS=[
    if(mode=="start")t=setTimeout(()=>{if(!$("#blade"))return;bl.setAttribute("d","M220 150L186 104");$("#swt").textContent="Contact ouvert";f2.classList.remove("on");st.textContent="Lancé : le condensateur de démarrage est hors circuit"},2500);
    else st.textContent="Le moteur tourne, condensateur toujours en circuit";
   };
-  $$("#modes button").forEach(b=>{b.classList.toggle("vu",S.vm.includes(b.dataset.m));b.onclick=e=>{mode=b.dataset.m;$$("#modes button").forEach(x=>x.classList.toggle("on",x==b));set();if(e.isTrusted){if(!S.vm.includes(mode))S.vm.push(mode);b.classList.add("vu");save();progress()}}});
+  $$("#modes button").forEach(b=>{b.classList.toggle("vu",S.vm.includes(b.dataset.m));b.onclick=e=>{mode=b.dataset.m;$$("#modes button").forEach(x=>x.classList.toggle("on",x==b));if(e.isTrusted)on=true;set();if(e.isTrusted){if(!S.vm.includes(mode))S.vm.push(mode);b.classList.add("vu");save();progress()}}});
   $("#power").onclick=e=>{on=!on;set();if(e.isTrusted){S.power=1;save();progress()}};
   set();
  }},
@@ -448,9 +453,80 @@ const SCREENS=[
   choice($$("#exo .opt"),$("#exfb"),1,["Non : l'écart dépasse largement 5 %."+calc,"Bonne réponse."+calc,"Non : seule la plage de tolérance compte."+calc],"exo",()=>$("#gauge").style.visibility="visible");
  }},
 
+/* charge au multimètre */
+{ch:4,title:"Condensateur chargé ?",render:()=>{
+ const lbl=(x,y,t)=>`<text x="${x}" y="${y}" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">${t}</text>`;
+ const jack=(x,t,c)=>`<circle cx="${x}" cy="352" r="12" fill="#111" stroke="${c}" stroke-width="4"/>${lbl(x,386,t)}`;
+ const probe=(id,c)=>`<g class="mv" id="${id}"><path d="M0 0V-22" stroke="#777" stroke-width="4"/><rect x="-14" y="-30" width="28" height="8" rx="3" fill="${c}"/><rect x="-8" y="-92" width="16" height="64" rx="7" fill="${c}"/></g>`;
+ return `
+<h1>Le condensateur est-il chargé ? <span class="t">Chapitre 4 · 1 min 30</span></h1>
+<p class="lead">Appareil <b>hors tension</b>, absence de tension <b>vérifiée au VAT</b>. Cliquez sur les 5 étapes.</p>
+<div class="row">
+ <div class="card" style="width:700px;padding:8px">
+ <svg width="682" height="410" viewBox="0 0 682 410" aria-label="Animation : mesure de la charge d'un condensateur au multimètre">${DEFS}
+  <rect x="16" y="6" width="232" height="398" rx="24" fill="#3a3f45" stroke="#f0b000" stroke-width="8"/>
+  <rect x="38" y="26" width="188" height="86" rx="8" fill="#c5dcc0"/>
+  <text id="val" x="196" y="86" font-size="40" font-weight="700" text-anchor="end" style="font-family:Consolas,monospace"></text>
+  <text id="unit" x="216" y="86" font-size="18" text-anchor="end"></text><text id="mode" x="48" y="45" font-size="13" font-weight="700"></text>
+  ${lbl(58,174,"OFF")}${lbl(80,142,"V~")}${lbl(132,128,"V⎓")}${lbl(184,142,"Ω")}${lbl(208,174,"µF")}
+  <circle cx="132" cy="200" r="52" fill="#15171a"/><g class="mv" id="knob"><rect x="126" y="152" width="12" height="52" rx="5" fill="#f07d00"/></g>
+  <text id="cal" x="132" y="292" font-size="14" font-weight="700" fill="#ffd27a" text-anchor="middle"></text>
+  ${jack(66,"10 A","#999")}${jack(132,"COM","#555")}${jack(198,"V Ω","#d22")}
+  <g transform="translate(440,150)">
+   <rect x="26" y="-14" width="18" height="30" fill="#b08d57"/><rect x="106" y="-14" width="18" height="30" fill="#b08d57"/>
+   <rect x="0" y="14" width="150" height="210" rx="14" fill="url(#alu)" stroke="#555" stroke-width="2"/>
+   <rect x="16" y="54" width="118" height="70" rx="6" fill="#fff"/><text x="75" y="82" font-size="18" font-weight="700" text-anchor="middle">20 µF ± 5 %</text><text x="75" y="108" font-size="13" text-anchor="middle">425 V~ · S2</text>
+   <rect x="16" y="144" width="118" height="18" rx="9" fill="#fff" stroke="#777"/><rect id="lvl" x="16" y="144" width="118" height="18" rx="9" style="transition:width 3s linear"/>
+   <text id="etat" x="75" y="196" font-size="19" font-weight="800" text-anchor="middle"></text>
+  </g>
+  <path class="mv wire" id="ln" style="stroke:#111;stroke-width:5"/><path class="mv wire" id="lr" style="stroke:#c62828;stroke-width:5"/>
+  ${probe("pn","#222")}${probe("pr","#c62828")}
+  <g class="mv" id="dis"><path d="M466 136V70M556 136V70" stroke="#f07d00" stroke-width="13" stroke-linecap="round"/><path d="M466 70H488M534 70H556" stroke="#555" stroke-width="5"/><rect x="486" y="56" width="50" height="28" rx="6" fill="#d9c7a0" stroke="#555" stroke-width="2"/><text x="511" y="45" font-size="14" font-weight="700" text-anchor="middle">20 kΩ · 5 W</text><text id="chrono" x="511" y="122" font-size="22" font-weight="800" text-anchor="middle" fill="#b85e00"></text></g>
+ </svg></div>
+ <div style="flex:1;display:flex;flex-direction:column;gap:8px" id="msteps"></div>
+</div>
+<div class="row" style="margin-top:10px">
+ <div class="alert" style="flex:1">⚠️ <b>Piège :</b> la charge qui reste est une tension <b>continue</b>. En <b>V~</b>, l'écran peut afficher 0 alors que le condensateur est chargé.</div>
+ <div class="key" style="flex:1">Le multimètre contrôle ici la <b>charge restante</b>. Il <b>ne remplace pas le VAT</b>. Jamais de tournevis entre les bornes.</div>
+</div>`},
+ bind(){
+  const M=[["Brancher les cordons","Noir sur COM, rouge sur V. Jamais sur la borne 10 A."],
+   ["Régler : V⎓, calibre 1000 V","Ou gamme automatique. Testez le multimètre sur une source connue."],
+   ["Mesurer entre les 2 bornes","Tenez les pointes derrière la garde. Un signe « − » indique seulement la polarité."],
+   ["Décharger avec la résistance","Dispositif isolé prévu par votre procédure, au moins 10 s."],
+   ["Mesurer à nouveau","La valeur doit être proche de 0 V."]];
+  let timers=[];
+  const later=(f,ms)=>timers.push(setTimeout(()=>{if($("#val"))f()},ms));
+  const move=(id,v)=>$("#"+id).style.transform=v;
+  const path=(id,d)=>$("#"+id).style.d=`path("${d}")`;
+  const txt=(id,t,c)=>{const e=$("#"+id);e.textContent=t;if(c)e.setAttribute("fill",c)};
+  const show=k=>{
+   timers.forEach(clearTimeout);timers=[];
+   const on=k==3||k==5;
+   path("ln",k<1?"M110 408 C150 400 260 400 300 300 C310 270 320 270 330 278":on?"M132 352 C150 470 300 330 320 200 C340 20 466 -10 466 48":"M132 352 C150 420 260 400 300 330 C320 270 330 270 330 278");
+   path("lr",k<1?"M200 408 C260 408 340 400 360 320 C370 270 380 270 390 278":on?"M198 352 C260 420 340 330 350 200 C370 0 556 -8 556 48":"M198 352 C230 420 340 400 370 330 C385 270 390 270 390 278");
+   move("pn",on?"translate(466px,140px)":"translate(330px,370px)");move("pr",on?"translate(556px,140px)":"translate(390px,370px)");
+   move("knob",k>=2?"rotate(0deg)":"rotate(-60deg)");
+   txt("mode",k>=2?"DC  V⎓":"");txt("cal",k>=2?"calibre 1000 V":"");txt("unit",k>=2?"V":"");
+   $("#dis").style.opacity=k==4?1:0;move("dis",k==4?"translate(0,0)":"translate(0,-40px)");
+   const lvl=$("#lvl"),charge=(w,c,t)=>{lvl.style.width=w+"px";lvl.setAttribute("fill",c);txt("etat",t,c)};
+   const val=(v,c)=>txt("val",v,c||"#1d2023");
+   val(k>=2?"0.0":"");
+   if(k<3)charge(118,"#8a9097","? inconnu");
+   if(k==3){charge(118,"#b3261e","⚡ CHARGÉ");later(()=>val("186.2"),700);later(()=>val("312.4","#b3261e"),1000);later(()=>val("311.8","#b3261e"),2200);later(()=>val("311.1","#b3261e"),3400)}
+   if(k==4){charge(118,"#b3261e","Décharge…");later(()=>charge(0,"#b3261e","Décharge…"),500);for(let i=0;i<=10;i++)later(()=>txt("chrono",(10-i)+" s"),500+i*300)}
+   if(k==5){charge(0,"#1e7d46","✔ DÉCHARGÉ");later(()=>val("0.0","#1e7d46"),800)}
+  };
+  const list=cur=>{
+   $("#msteps").innerHTML=M.map((m,i)=>{const k=i+1,done=k<=S.mm,nx=k==S.mm+1;return `<button class="opt mstep ${done?"good":""} ${nx?"next":""} ${k==cur?"cur":""}" data-k="${k}" ${done||nx?"":"disabled"}><b>${k}</b><span><strong>${m[0]}</strong><br><span style="font-size:13px">${m[1]}</span></span></button>`}).join("");
+   $$(".mstep").forEach(b=>b.onclick=e=>{const k=+b.dataset.k;show(k);if(e.isTrusted){S.mm=Math.max(S.mm,k);save()}list(k);progress()});
+  };
+  show(0);list(0);
+ }},
+
 /* 9 remplacement */
-{ch:4,title:"Remplacement",render:()=>`
-<h1>Choisir le remplaçant <span class="t">Chapitre 4 · 1 min</span></h1>
+{ch:5,title:"Remplacement",render:()=>`
+<h1>Choisir le remplaçant <span class="t">Chapitre 5 · 1 min</span></h1>
 <p class="lead">Sept critères à comparer, <b>tous</b>.</p>
 <div class="row">
 <div class="card" style="width:330px;padding:6px;display:grid;place-items:center;align-self:flex-start">
@@ -470,7 +546,7 @@ const SCREENS=[
  bind(){choice($$("#repl .opt"),$("#rfb"),2,["Non : classe de sécurité inférieure à celle d'origine.","Non : un condensateur de démarrage n'est pas prévu pour un service permanent.","Oui : tous les critères correspondent. Vérifiez encore la référence préconisée par le constructeur.","Non : tension nominale insuffisante. La même capacité ne suffit pas."],"repl")}},
 
 /* 10 quiz */
-{ch:5,title:"Quiz final",render:()=>`<div id="quiz"></div>`,bind(){renderQuiz()}}
+{ch:6,title:"Quiz final",render:()=>`<div id="quiz"></div>`,bind(){renderQuiz()}}
 ];
 
 function choice(btns,fb,good,msgs,key,after){
@@ -494,9 +570,9 @@ function renderQuiz(){
  const score=q.answers.reduce((a,v,k)=>a+(v===Q[k][2]?1:0),0);
  const dots=Q.map((x,k)=>`<i class="${q.answers[k]!=null?(q.answers[k]===x[2]?"ok":"ko"):k==i?"cur":""}"></i>`).join("");
  if(i>=Q.length){
-  const pct=score*20,ok=pct>=80;S.best=Math.max(S.best||0,pct);save();report();progress();
+  const pct=score*20,ok=pct>=100;S.best=Math.max(S.best||0,pct);save();report();progress();
   voiceFor(ok?"rok":"rko",[]);
-  z.innerHTML=`<h1>Résultat</h1><div class="row"><div class="card" style="width:520px;text-align:center"><div class="score" style="color:var(--${ok?"ok":"ko"})" id="score">${pct} %</div><p style="font-size:20px;font-weight:700">${score} / 5 · ${ok?"✔ Module validé":"Non validé (80 % requis)"}</p><p style="margin:8px 0 14px">Meilleur score : ${S.best} %</p><button class="btn sec" id="retry">↺ Recommencer le quiz</button><a class="btn" id="fiche" href="Fiche_synthese_condensateurs.pdf" download target="_blank" style="display:inline-block;margin-top:10px;text-decoration:none">📄 Télécharger la fiche synthèse</a></div>
+  z.innerHTML=`<h1>Résultat</h1><div class="row"><div class="card" style="width:520px;text-align:center"><div class="score" style="color:var(--${ok?"ok":"ko"})" id="score">${pct} %</div><p style="font-size:20px;font-weight:700">${score} / 5 · ${ok?"✔ Module validé":"Non validé (100 % requis)"}</p><p style="margin:8px 0 14px">Meilleur score : ${S.best} %</p><button class="btn sec" id="retry">↺ Recommencer le quiz</button><a class="btn" id="fiche" href="Fiche_synthese_condensateurs.pdf" download target="_blank" style="display:inline-block;margin-top:10px;text-decoration:none">📄 Télécharger la fiche synthèse</a></div>
   <div class="card" style="flex:1"><h2>Mémo terrain</h2><ul style="line-height:1.9"><li>Permanent ≠ démarrage</li><li>12 µF ± 5 % = 11,4 à 12,6 µF</li><li>P0/P1/P2 = anciens S0/S1/S2 ; S3 = film segmenté</li><li>Hors tension → VAT → décharger → mesurer</li><li>Jamais de tournevis entre les bornes</li><li>Même µF ne veut pas dire même condensateur</li></ul></div></div>
   <div class="card" style="margin-top:14px"><h2>Vos réponses</h2>${Q.map((x,k)=>`<p>${q.answers[k]===x[2]?"✅":"❌"} ${k+1}. ${x[0]}</p>`).join("")}</div>
   <details class="card" style="margin-top:10px;max-height:170px;overflow:auto;padding:8px 18px"><summary>Sources du module</summary>
@@ -505,7 +581,7 @@ function renderQuiz(){
   return;
  }
  const [t,opts,good,why]=Q[i],ans=q.answers[i];
- z.innerHTML=`<h1>Quiz final <span class="t">Chapitre 5 · 2 min · 80 % requis</span></h1><div class="dots" style="margin-top:12px">${dots}</div>
+ z.innerHTML=`<h1>Quiz final <span class="t">Chapitre 6 · 2 min · 100 % requis</span></h1><div class="dots" style="margin-top:12px">${dots}</div>
  <div class="card" style="padding:22px 26px"><p style="color:var(--g2)">Question ${i+1} / 5</p><h2 style="font-size:23px;margin:6px 0 16px">${t}</h2>
  <div style="display:flex;flex-direction:column;gap:10px">${opts.map((o,k)=>`<button class="opt ${ans!=null?(k===good?"good":k===ans?"bad":""):""}" data-k="${k}" ${ans!=null?"disabled":""}><b>${L[k]}</b>${o}</button>`).join("")}</div></div>
  <div class="fb ${ans!=null?"show "+(ans===good?"ok":"ko"):""}" style="margin-top:12px" aria-live="polite">${ans!=null?`<b>${ans===good?"✔ Correct.":"✖ Incorrect. Réponse : "+L[good]+"."}</b> ${why}`:""}</div>
@@ -531,7 +607,7 @@ const REVEAL={0:[[".card h2",1],[".card ul",1],[".card .alert",2]],
  6:[[".symp",0],["main .row>.card",1],[".screen>.key",2]],
  7:[[".screen .row .alert",1],[".screen .row .key",2]],
  8:[["main .row .card:nth-child(1)",1]],
- 9:[[".crit",0],["#repl",1],[".screen .key",2]]};
+ 10:[[".crit",0],["#repl",1],[".screen .key",2]]};
 const clickIf=s=>{const e=$(s);if(e)e.click()};
 /* démonstration du moteur pilotée par la voix */
 const CUES={1:{1:()=>clickIf("#power"),3:()=>clickIf('[data-m="start"]'),4:()=>clickIf('[data-m="hs"]')}};
@@ -571,22 +647,25 @@ function chapterDone(c){
  if(c==1)return seen;
  if(c==2)return seen&&S.marks.length==8;
  if(c==3)return seen&&S.symp.length==4&&S.scen===1&&S.step==4&&S.exo===1;
- if(c==4)return seen&&S.repl===2;
- if(c==5)return (S.best||0)>=80;
+ if(c==4)return seen&&S.mm==5;
+ if(c==5)return seen&&S.repl===2;
+ if(c==6)return (S.best||0)>=100;
  return false;
 }
-const vid=i=>"s"+String(i+1).padStart(2,"0");
+const AUD=["s01","s02","s03","s04","s05","s06","s07","s08","s09","mm","s10"];
+const vid=i=>AUD[i];
 function missing(i){
  const m=[],n=(a,b,t)=>{if(a<b)m.push(t+" ("+a+"/"+b+")")};
- if(i<10&&!S.heard[vid(i)])m.push("écouter la voix jusqu'au bout");
- if(i==1){n(S.vm.length,3,"cliquer les 3 cas");if(!S.power)m.push("mettre sous tension")}
+ if(i<11&&!S.heard[vid(i)])m.push("écouter la voix jusqu'au bout");
+ if(i==1){n(S.vm.length,3,"cliquer les 3 boutons au-dessus du schéma")}
  if(i==2&&!S.slid)m.push("bouger le curseur");
  if(i==3){n(S.marks.length,8,"marquages");if(S.marks.includes("v")&&!S.heard.m3)m.push("écouter le point 3");if(S.marks.includes("en")&&!S.heard.m8)m.push("écouter le point 8")}
  if(i==4)n(S.cls.length,4,"classes S0 à S3");
  if(i==6){n(S.symp.length,4,"indices");if(S.scen!==1)m.push("réussir la situation")}
  if(i==7)n(S.step,4,"actions à ordonner");
  if(i==8&&S.exo!==1)m.push("trouver la bonne réponse");
- if(i==9&&S.repl!==2)m.push("choisir le bon remplaçant");
+ if(i==9)n(S.mm,5,"étapes au multimètre");
+ if(i==10&&S.repl!==2)m.push("choisir le bon remplaçant");
  return m;
 }
 const maxScreen=()=>{if(UNLOCK)return SCREENS.length-1;let i=0;while(i<SCREENS.length-1&&S.ok[i])i++;return i};
@@ -597,11 +676,12 @@ function lock(){
  $("#next").disabled=!open;
  $("#todo").textContent=open||last?"":"🔒 À faire : "+m[0];
  const g=$("#go");if(g)g.disabled=!open;
+ $("#main").classList.toggle("avous",!!S.heard[vid(i)]&&!S.ok[i]);
 }
 function progress(){
  lock();
- const n=[1,2,3,4,5].filter(chapterDone).length;
- $("#bar i").style.width=(n*20)+"%";$("#pct").textContent=(UNLOCK?"🔓 ":"")+n*20+" %";
+ const n=[1,2,3,4,5,6].filter(chapterDone).length,q=Math.round(n*100/6);
+ $("#bar i").style.width=q+"%";$("#pct").textContent=(UNLOCK?"🔓 ":"")+q+" %";
  const max=maxScreen();
  $$("#nav button").forEach((b,c)=>{b.classList.toggle("done",chapterDone(c));b.classList.toggle("on",SCREENS[S.screen].ch===c);b.disabled=first(c)>max});
 }
@@ -612,7 +692,7 @@ function go(i){
  $("#main").innerHTML=`<div class="screen">${s.render()}</div>`;
  stopVoice();
  if(s.bind)s.bind();
- if(s.ch!==5&&!(i==0&&!S.help))voiceFor(vid(i),REVEAL[i]||[],CUES[i]);
+ if(s.ch!==6&&!(i==0&&!S.help))voiceFor(vid(i),REVEAL[i]||[],CUES[i]);
  $("#prev").disabled=i==0;
  $("#cnt2").textContent=`${i+1} / ${SCREENS.length}`;
  progress();
