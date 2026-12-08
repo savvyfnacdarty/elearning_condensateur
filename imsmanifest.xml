@@ -7,11 +7,14 @@
  </organization></organizations>
  <resources><resource identifier="RES1" type="webcontent" adlcp:scormtype="sco" href="index.html">
   <file href="index.html"/>
+  <file href="Fiche_synthese_condensateurs.pdf"/>
   <file href="audio/c1.mp3"/>
   <file href="audio/c2.mp3"/>
   <file href="audio/c3.mp3"/>
   <file href="audio/c4.mp3"/>
   <file href="audio/c5.mp3"/>
+  <file href="audio/m3.mp3"/>
+  <file href="audio/m8.mp3"/>
   <file href="audio/q1.mp3"/>
   <file href="audio/q2.mp3"/>
   <file href="audio/q3.mp3"/>
@@ -29,5 +32,8 @@
   <file href="audio/s08.mp3"/>
   <file href="audio/s09.mp3"/>
   <file href="audio/s10.mp3"/>
+  <file href="img/blanc.png"/>
+  <file href="img/ducati.png"/>
+  <file href="img/label.jpg"/>
  </resource></resources>
 </manifest>
