@@ -28,6 +28,7 @@
   <file href="audio/s03.mp3"/>
   <file href="audio/s04.mp3"/>
   <file href="audio/s05.mp3"/>
+  <file href="audio/s05b.mp3"/>
   <file href="audio/s06.mp3"/>
   <file href="audio/s07.mp3"/>
   <file href="audio/s08.mp3"/>
@@ -36,5 +37,6 @@
   <file href="img/blanc.png"/>
   <file href="img/ducati.png"/>
   <file href="img/label.jpg"/>
+  <file href="img/p2.jpg"/>
  </resource></resources>
 </manifest>
