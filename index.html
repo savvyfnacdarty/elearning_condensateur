@@ -613,7 +613,7 @@ function renderQuiz(){
   <div class="card" style="margin-top:14px"><h2>Vos réponses</h2>${Q.map((x,k)=>`<p>${isOK(k,q.answers[k])?"✅":"❌"} ${k+1}. ${x[0].replace(" (plusieurs bonnes réponses)","")}</p>`).join("")}</div>
   <details class="card" style="margin-top:10px;max-height:170px;overflow:auto;padding:8px 18px"><summary>Sources du module</summary>
   <p>IEC 60252-1:2010 + A1:2013 (EN 60252-1:2011/A1:2013), extraits publics : classes de sécurité, définitions — cdn.standards.iteh.ai</p><p>IEC 60252-2:2010 + A1:2013, extrait public : domaine d'application — vde-verlag.de</p><p>TDK Electronics, « AC Film Capacitors » : classes de fonctionnement A à D</p><p>WEG, « AC Capacitors – Safety and application manual »</p><p>Voix de synthèse : Piper, modèle fr_FR-siwis (corpus SIWIS, licence CC BY 4.0)</p><p>INRS ED 6109, « Consignations et déconsignations » ; INRS, dossier « Risques électriques – habilitation » (NF C 18-510)</p></details>`;
-  $("#retry").onclick=()=>{S.quiz={i:0,answers:[],sel:[]};save();renderQuiz()};
+  $("#retry").onclick=()=>{S.quiz={i:0,answers:[],sel:[]};save();renderQuiz();progress()};
   return;
  }
  const [t,opts,good,why,multi]=Q[i],ans=q.answers[i];
@@ -632,6 +632,7 @@ function renderQuiz(){
   const v=$("#qv");if(v)v.onclick=()=>{q.answers[i]=(q.sel||[]).slice().sort();q.sel=[];save();renderQuiz()}}
  else $$(".opt",z).forEach(b=>b.onclick=()=>{q.answers[i]=+b.dataset.k;save();renderQuiz()});
  voiceFor((ans==null?"q":"c")+(i+1),[]);
+ progress();
  const n=$("#qn");if(n)n.onclick=()=>{q.i++;save();renderQuiz()};
 }
 
@@ -721,8 +722,8 @@ function lock(){
  if(!last&&!m.length&&!S.ok[i]){S.ok[i]=1;save()}
  const open=!last&&(UNLOCK||S.ok[i]);
  const nx=$("#next");
- if(last){const v=UNLOCK||(S.best||0)>=100;nx.textContent="Retour au site : page de connexion Bealink ▶";nx.disabled=!v;nx.onclick=()=>{window.open(BEA,"_blank","noopener")};
-  $("#todo").textContent=v?"":"🔒 À faire : réussir le quiz (100 %)"}
+ if(last){const v=S.quiz.i>=Q.length;nx.textContent="Retour au site : page de connexion Bealink ▶";nx.disabled=!v;nx.onclick=()=>{if(S.quiz.i>=Q.length)window.open(BEA,"_blank","noopener")};
+  $("#todo").textContent=v?"":"🔒 À faire : terminer le quiz"}
  else{nx.textContent="Suivant ▶";nx.onclick=()=>go(S.screen+1);nx.disabled=!open;
  $("#todo").textContent=open?"":"🔒 À faire : "+m[0]}
  const g=$("#go");if(g)g.disabled=!open;
