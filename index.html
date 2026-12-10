@@ -334,7 +334,7 @@ const SCREENS=[
 /* 4 classes de sécurité */
 {ch:2,title:"Classes de sécurité",render:()=>`
 <h1>Classes de sécurité : que se passe-t-il en cas de défaut ?</h1>
-<p class="lead">Édition en vigueur de la norme : <b>S0 à S3</b>. Sur le terrain, vous verrez encore <b>P0, P1, P2</b>. Cliquez sur chaque classe.</p>
+<p class="lead">Édition en vigueur de la norme : <b>S0 à S3</b>. Sur le terrain, vous verrez encore <b>P0, P1, P2</b>. Cliquez sur les quatre cases.</p>
 <div class="chips" id="chips">
  <button class="chip" data-c="0"><strong>S0</strong><span>ancien P0</span></button>
  <button class="chip" data-c="1"><strong>S1</strong><span>ancien P1</span></button>
@@ -343,7 +343,7 @@ const SCREENS=[
 </div>
 <div class="row" style="margin-top:14px">
  <div class="card" style="width:520px;height:250px;display:grid;place-items:center"><svg id="fail" width="480" height="215" viewBox="0 0 480 215" aria-live="polite"></svg></div>
- <div class="card" style="flex:1;height:250px" id="cinfo" aria-live="polite"><h2>Choisissez une classe</h2></div>
+ <div class="card" style="flex:1;height:250px" id="cinfo" aria-live="polite"><h2>Cliquez sur une case pour afficher son explication.</h2></div>
 </div>
 <div id="two" class="hide"><div class="key" style="margin-top:14px"><b>Sans raccourci trompeur :</b> une classe de sécurité n'indique ni la qualité ni la durée de vie. Elle ne rend pas le condensateur « incassable » ni sans danger à manipuler.</div>
 <div class="alert" style="margin-top:10px">Au remplacement : respectez la classe exigée par le constructeur. <b>Jamais de classe inférieure</b> « pour dépanner ».</div></div>`,
@@ -358,7 +358,7 @@ const SCREENS=[
    $("#cinfo").innerHTML=i==2?`<h2>${h}</h2><div style="display:flex;gap:18px;align-items:flex-start;animation:in .3s"><div style="flex:1"><p style="font-size:17px">${p}</p><p style="font-size:14px;line-height:1.4;margin-top:8px;font-weight:700;color:var(--od)">Le matériau du boîtier, plastique ou métal, ne détermine pas à lui seul la compatibilité. Pour remplacer un condensateur, il faut vérifier ses caractéristiques électriques, sa classe de sécurité et ses dimensions.</p></div><figure style="flex:none;text-align:center"><img src="img/p2.jpg" alt="Condensateur plastique blanc marqué P2 SH" style="height:168px;border-radius:8px;display:block"><figcaption style="font-size:12px;color:var(--g2);margin-top:3px">Marquage « P2 SH »</figcaption></figure></div>`:`<h2>${h}</h2><p style="font-size:17px;animation:in .3s">${p}</p>`};
   $$("#chips .chip").forEach(b=>{const c=+b.dataset.c;b.classList.toggle("vu",S.cls.includes(c));b.onclick=e=>{$$("#chips .chip").forEach(x=>x.classList.toggle("on",x==b));draw(c);if(e.isTrusted){if(!S.cls.includes(c))S.cls.push(c);b.classList.add("vu");save();if(S.cls.length==4){$("#two").classList.remove("hide");if(!S.heard.s05b)playExtra("s05b")}progress()}}});
   if(S.cls.length==4)$("#two").classList.remove("hide");
-  $$("#chips .chip")[0].click();
+  
  }},
 
 /* SH */
